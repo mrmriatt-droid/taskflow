@@ -1,0 +1,60 @@
+
+.add-task {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 24px;
+  margin-top: 28px;
+  background: #ffffff;
+  border: 1px solid #eeeeF5;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(30, 35, 60, 0.05);
+}
+
+.add-task input,
+.add-task select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  background: white;
+  border: 1px solid #dfe2eb;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.add-task input:focus,
+.add-task select:focus {
+  border-color: #625cf0;
+}
+
+.add-task button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  min-width: 150px;
+  padding: 12px 22px;
+  background: #625cf0;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-task button:hover {
+  background: #5049dc;
+}
+
+@media (max-width: 650px) {
+  .add-task {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .add-task button {
+    width: 100%;
+  }
+}

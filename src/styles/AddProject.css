@@ -1,0 +1,77 @@
+
+.add-project {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  margin-top: 28px;
+  background: #ffffff;
+  border: 1px solid #eeeeF5;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(30, 35, 60, 0.05);
+}
+
+.add-project h2 {
+  margin: 0 0 4px;
+  color: #202b40;
+  font-size: 22px;
+}
+
+.add-project input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #dfe2eb;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.add-project input:focus {
+  border-color: #625cf0;
+}
+
+.add-project button {
+  align-self: flex-start;
+  min-width: 150px;
+  padding: 12px 22px;
+  background: #625cf0;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-project button:hover {
+  background: #5049dc;
+}
+
+@media (min-width: 650px) {
+  .add-project {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .add-project h2 {
+    grid-column: 1 / -1;
+  }
+
+  .add-project button {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 500px) {
+  .add-project {
+    padding: 18px;
+  }
+
+  .add-project button {
+    width: 100%;
+  }
+}

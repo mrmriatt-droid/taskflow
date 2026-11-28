@@ -1,0 +1,165 @@
+.projects-page h1 {
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+/* Form */
+.project-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.project-input {
+  flex: 1;
+  min-width: 180px;
+  padding: 13px 15px;
+  border: 1px solid #dbe1ea;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.project-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.1);
+}
+
+.project-submit,
+.project-cancel,
+.project-edit,
+.project-delete {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.project-submit {
+  background: #6366f1;
+  color: white;
+}
+
+.project-submit:hover {
+  background: #4f46e5;
+}
+
+.project-cancel {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+/* Project Cards */
+.project-card {
+  background: white;
+  padding: 22px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.project-card h2 {
+  margin: 0 0 10px;
+  color: #1f2937;
+  font-size: 19px;
+}
+
+.project-card p {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.project-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.project-link {
+  color: #6366f1;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+.project-edit {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.project-delete {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.project-edit:hover,
+.project-delete:hover,
+.project-cancel:hover {
+  opacity: 0.8;
+}
+
+.empty-projects {
+  color: #9ca3af;
+  text-align: center;
+  padding: 25px;
+}
+
+
+
+.project-search {
+  width: 100%;
+  padding: 12px;
+  margin: 20px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .project-form {
+    flex-direction: column;
+  }
+
+  .project-input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .project-submit,
+  .project-cancel {
+    width: 100%;
+  }
+}
+
+.pro-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.pro-list-header h2 {
+  font-size: 22px;
+}
+
+.pro-list-header span {
+  color: #64748b;
+  font-size: 14px;
+}

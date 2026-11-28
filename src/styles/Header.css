@@ -1,0 +1,244 @@
+
+/* =========================
+   Header
+========================= */
+
+.header {
+  height: 92px;
+  padding: 0 38px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid #e2e8f0;
+  position: relative;
+  z-index: 10;
+}
+
+.header h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+/* =========================
+   User Section
+========================= */
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  position: relative;
+  min-width: 0;
+}
+
+.header-greeting {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.header-greeting .welcome-text {
+  font-size: 16px;
+  color: #1e293b;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.header-greeting .user-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1e293b;
+  white-space: nowrap;
+}
+
+/* =========================
+   Profile Avatar
+========================= */
+
+.profile-avatar {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 50%;
+  border: none;
+  background: #6366f1;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, transform 0.2s;
+  flex-shrink: 0;
+}
+
+.profile-avatar:hover {
+  background: #4f46e5;
+  transform: scale(1.05);
+}
+
+/* =========================
+   Profile Dropdown
+========================= */
+
+.profile-dropdown {
+  position: absolute;
+  top: calc(100% + 14px);
+  right: 0;
+  width: 270px;
+  padding: 18px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  z-index: 100;
+  animation: dropdownFade 0.2s ease;
+}
+
+/* Profile Information */
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding-bottom: 14px;
+}
+
+.profile-info strong {
+  font-size: 16px;
+  color: #1e293b;
+}
+
+.profile-info span {
+  font-size: 13px;
+  color: #64748b;
+  overflow-wrap: anywhere;
+}
+
+/* Divider */
+
+.profile-dropdown hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin: 0 0 10px;
+}
+
+/* Logout Button */
+
+.profile-dropdown button {
+  width: 100%;
+  padding: 11px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #ef4444;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.profile-dropdown button:hover {
+  background: #fef2f2;
+}
+
+/* =========================
+   Dropdown Overlay
+========================= */
+
+.dropdown-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+}
+
+/* =========================
+   Animation
+========================= */
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   Medium Screens
+========================= */
+
+@media (max-width: 1100px) {
+  .header {
+    padding: 0 24px;
+  }
+
+  .header-user {
+    gap: 10px;
+  }
+
+  .header-greeting {
+    gap: 0;
+  }
+
+  .header-greeting .welcome-text {
+    display: none;
+  }
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 600px) {
+  .header {
+    padding: 0 12px;
+    height: 75px;
+    gap: 8px;
+  }
+
+  .header h2 {
+    font-size: 20px;
+  }
+
+  .header-user {
+    gap: 8px;
+  }
+
+  .header-greeting {
+    min-width: 0;
+    max-width: 145px;
+  }
+
+  .header-greeting .user-name {
+    max-width: 145px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 12px;
+  }
+
+  .profile-avatar {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    font-size: 15px;
+  }
+
+  .profile-dropdown {
+    width: 250px;
+    max-width: calc(100vw - 24px);
+  }
+}
